@@ -1,0 +1,20 @@
+﻿AWSTemplateFormatVersion: '2010-09-09'
+Transform: AWS::Serverless-2016-10-31
+Description: FogMode AI - Local AWS Lambda connection risk analysis
+
+Resources:
+  ConnectionRiskFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: fogmode-connection-risk
+      Runtime: python3.13
+      Handler: app.lambda_handler.handler
+      CodeUri: ../../backend/
+      MemorySize: 128
+      Timeout: 10
+      Events:
+        AnalyzeConnection:
+          Type: Api
+          Properties:
+            Path: /analyze
+            Method: post

@@ -1,0 +1,3 @@
+﻿{
+  "body": "{\"connection_gap_min\": 30, \"transfer_time_min\": 10, \"arrival_delay_min\": 12, \"uncertainty_min\": 3}"
+}

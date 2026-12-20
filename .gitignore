@@ -1,0 +1,29 @@
+﻿# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Node.js
+node_modules/
+dist/
+npm-debug.log*
+
+# AWS SAM generated files
+.aws-sam/
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
