@@ -19,3 +19,7 @@ SAM template validation, build, and packaged Lambda handler testing completed lo
 
 ## Limitations
 Live railway and weather feeds are not connected. Risk scores are heuristic indicators, not calibrated probabilities.
+
+## Application Screenshot
+
+![FogMode AI Dashboard](frontend/public/fogmode-dashboard.png)
